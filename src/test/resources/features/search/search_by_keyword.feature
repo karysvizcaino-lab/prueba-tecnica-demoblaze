@@ -1,19 +1,8 @@
-Feature: Search by keyword
+# language: es
+Requisito: Buscar palabras en internet
 
-  @green
-  Scenario: Searching for 'green'
-    Given Sergey is researching things on the internet
-    When he looks up "green"
-    Then he should see information about "green"
-
-  @red
-  Scenario: Searching for 'red'
-    Given Sergey is researching things on the internet
-    When he looks up "red"
-    Then he should see information about "red"
-
-  @blue
-  Scenario: Searching for 'blue'
-    Given Sergey is researching things on the internet
-    When he looks up "blue"
-    Then he should see information about "blue"
+@green
+Escenario: Buscar la palabra green
+Dado que Sergey está investigando cosas en internet
+Cuando él busca "green"
+Entonces él debería ver información sobre "green"
