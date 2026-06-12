@@ -1,0 +1,35 @@
+=======================================================================
+                    CONCLUSIONES Y HALLAZGOS DE QA
+========================================================================
+
+------------------------------------------------------------------------
+1. RESUMEN DE LA IMPLEMENTACIÓN
+------------------------------------------------------------------------
+- Las pruebas se ejecutaron con éxito en el flujo de compra de la plataforma Demoblaze.
+- En la estructura del proyecto se utilizó el patrón Screenplay,
+  lo que permite que el código sea ordenado, fácil de mantener y reutilizable en el futuro.
+- Para garantizar la estabilidad del test: Se colocaron tiempos de espera para asegurar
+  que la página cargue por completo antes de ingresar los datos.
+  Esto evita que la prueba falle si el sitio web se pone lento
+
+------------------------------------------------------------------------
+2. MÉTRICAS Y RESULTADOS DE LA PRUEBA
+------------------------------------------------------------------------
+- La cobertura de escenarios se realizo al 100% de casos exitosos (Pass).
+- Escenarios ejecutados:
+   * Flujo completo de compra
+   * Agregar 2 productos al carrito
+   * Completar los datos en el formulario de pedido
+   * Validar que la compra fue finalizada
+
+------------------------------------------------------------------------
+3. RECOMENDACIONES / OBSERVACIONES TÉCNICAS
+------------------------------------------------------------------------
+- Tiempos de carga: Se identificó que la ventana de confirmación del pedido ("Place Order")
+  tarda unos milisegundos en aparecer por completo.
+  Por este motivo, se agregaron tiempos de espera para asegurar que el sistema
+  no intente presionar los botones antes de que se muestren en la pantalla,
+  evitando así fallos falsos en la prueba.
+- Herramienta utilizada: Se usó Serenity BDD, ya que genera automáticamente un reporte visual
+  y detallado de cada paso realizado.
+  Esto facilita revisar los resultados y tener la evidencia de las pruebas funcionales.
